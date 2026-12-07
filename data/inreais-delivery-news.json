@@ -1,6 +1,6 @@
 {
   "project": "INREAIS DELIVERY",
-  "updated_at": "2026-12-07T02:31:36.137356+00:00",
+  "updated_at": "2026-12-07T13:15:22.905689+00:00",
   "source_policy": "Headlines and links for editorial review; no video reuse permission is implied.",
   "items": [
     {
@@ -9,7 +9,7 @@
       "published_at": "Wed, 30 Sep 2026 07:00:00 GMT",
       "source": "Wales Online",
       "category": "deliveroo",
-      "discovered_at": "2026-12-07T02:31:36.137356+00:00",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -42,7 +42,7 @@
       "published_at": "Wed, 29 Jul 2026 07:00:00 GMT",
       "source": "Deadline News",
       "category": "deliveroo",
-      "discovered_at": "2026-12-07T02:31:36.137356+00:00",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -53,7 +53,7 @@
       "published_at": "Wed, 29 Apr 2026 07:00:00 GMT",
       "source": "India Today",
       "category": "viral_food_delivery",
-      "discovered_at": "2026-12-07T02:31:36.137356+00:00",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -65,6 +65,17 @@
       "source": "The Independent",
       "category": "uk",
       "discovered_at": "2026-11-26T16:50:28.418183+00:00",
+      "status": "needs_review",
+      "editorial_note": "",
+      "video_permission": "not_checked"
+    },
+    {
+      "title": "Cost of living: Deliveroo and Uber couriers face uphill struggle - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE55WnpJSkMzdVM5OEtqQkhtR2pyQTh0cnl2SURYX3FjS0NtZUYxWVlyMkhNT0YtdzJ1ZVI2U3U3ekNYUGF5UlZPV3FhV1FPMjB1NnNGcw?oc=5",
+      "published_at": "Wed, 28 Dec 2022 08:00:00 GMT",
+      "source": "BBC",
+      "category": "controversies_food_delivery",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -97,7 +108,7 @@
       "published_at": "Wed, 26 Jun 2024 07:00:00 GMT",
       "source": "Rolling Stone",
       "category": "portugal_creator_stories",
-      "discovered_at": "2026-12-07T02:31:36.137356+00:00",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -130,7 +141,7 @@
       "published_at": "Wed, 26 Aug 2026 07:00:00 GMT",
       "source": "The Mary Sue",
       "category": "portugal",
-      "discovered_at": "2026-12-07T02:31:36.137356+00:00",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -152,7 +163,7 @@
       "published_at": "Wed, 26 Aug 2026 07:00:00 GMT",
       "source": "BBC",
       "category": "uber_eats",
-      "discovered_at": "2026-12-07T02:31:36.137356+00:00",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -185,7 +196,7 @@
       "published_at": "Wed, 24 Jun 2026 07:00:00 GMT",
       "source": "RetailDetail EU",
       "category": "just_eat",
-      "discovered_at": "2026-11-22T11:16:20.258044+00:00",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -196,7 +207,7 @@
       "published_at": "Wed, 23 Sep 2026 07:00:00 GMT",
       "source": "Irish Independent",
       "category": "ireland",
-      "discovered_at": "2026-12-07T02:31:36.137356+00:00",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -229,7 +240,7 @@
       "published_at": "Wed, 23 Jul 2025 07:00:00 GMT",
       "source": "LBC",
       "category": "portugal",
-      "discovered_at": "2026-11-28T03:19:05.942919+00:00",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -262,7 +273,7 @@
       "published_at": "Wed, 22 Jul 2026 07:00:00 GMT",
       "source": "RTE.ie",
       "category": "deliveroo",
-      "discovered_at": "2026-12-07T02:31:36.137356+00:00",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -295,7 +306,7 @@
       "published_at": "Wed, 20 Sep 2023 07:00:00 GMT",
       "source": "The Guardian",
       "category": "ireland",
-      "discovered_at": "2026-12-07T02:31:36.137356+00:00",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -372,7 +383,7 @@
       "published_at": "Wed, 17 Jun 2020 07:00:00 GMT",
       "source": "Outras Palavras",
       "category": "brazil",
-      "discovered_at": "2026-12-07T02:31:36.137356+00:00",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -438,7 +449,7 @@
       "published_at": "Wed, 15 Jul 2026 07:00:00 GMT",
       "source": "Wanted in Milan",
       "category": "controversies_food_delivery",
-      "discovered_at": "2026-12-07T02:31:36.137356+00:00",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -449,7 +460,7 @@
       "published_at": "Wed, 15 Jul 2026 07:00:00 GMT",
       "source": "Startup Story",
       "category": "curious_food_delivery",
-      "discovered_at": "2026-12-06T20:27:22.798808+00:00",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -460,7 +471,7 @@
       "published_at": "Wed, 15 Jul 2026 07:00:00 GMT",
       "source": "BBC",
       "category": "glovo",
-      "discovered_at": "2026-12-07T02:31:36.137356+00:00",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -493,7 +504,7 @@
       "published_at": "Wed, 14 Feb 2024 08:00:00 GMT",
       "source": "Big Issue",
       "category": "controversies_food_delivery",
-      "discovered_at": "2026-12-07T02:31:36.137356+00:00",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -515,7 +526,7 @@
       "published_at": "Wed, 14 Feb 2024 08:00:00 GMT",
       "source": "BBC",
       "category": "controversies_food_delivery",
-      "discovered_at": "2026-12-07T02:31:36.137356+00:00",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -526,7 +537,7 @@
       "published_at": "Wed, 13 May 2026 07:00:00 GMT",
       "source": "BBC",
       "category": "just_eat",
-      "discovered_at": "2026-12-07T02:31:36.137356+00:00",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -537,7 +548,7 @@
       "published_at": "Wed, 13 May 2026 07:00:00 GMT",
       "source": "BBC",
       "category": "deliveroo",
-      "discovered_at": "2026-12-07T02:31:36.137356+00:00",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -559,7 +570,7 @@
       "published_at": "Wed, 12 Oct 2022 07:00:00 GMT",
       "source": "Novara Media",
       "category": "controversies_food_delivery",
-      "discovered_at": "2026-12-07T02:31:36.137356+00:00",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -570,7 +581,7 @@
       "published_at": "Wed, 12 Nov 2025 08:00:00 GMT",
       "source": "Observador",
       "category": "portugal_creator_stories",
-      "discovered_at": "2026-12-07T02:31:36.137356+00:00",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -603,7 +614,7 @@
       "published_at": "Wed, 12 Aug 2026 07:00:00 GMT",
       "source": "Romania Insider",
       "category": "glovo",
-      "discovered_at": "2026-12-05T02:53:23.459978+00:00",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -614,7 +625,7 @@
       "published_at": "Wed, 11 Mar 2026 07:00:00 GMT",
       "source": "BreakingNews.ie",
       "category": "ireland",
-      "discovered_at": "2026-12-07T02:31:36.137356+00:00",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -625,7 +636,7 @@
       "published_at": "Wed, 10 Mar 2021 08:00:00 GMT",
       "source": "GOV.BR",
       "category": "brazil",
-      "discovered_at": "2026-12-07T02:31:36.137356+00:00",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -647,7 +658,7 @@
       "published_at": "Wed, 08 Jul 2026 07:00:00 GMT",
       "source": "Le Monde.fr",
       "category": "uber_eats",
-      "discovered_at": "2026-12-07T02:31:36.137356+00:00",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -658,7 +669,7 @@
       "published_at": "Wed, 08 Apr 2026 07:00:00 GMT",
       "source": "Retail Technology Innovation Hub",
       "category": "just_eat",
-      "discovered_at": "2026-12-07T02:31:36.137356+00:00",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -669,7 +680,7 @@
       "published_at": "Wed, 07 Apr 2021 07:00:00 GMT",
       "source": "The Guardian",
       "category": "controversies_food_delivery",
-      "discovered_at": "2026-12-07T02:31:36.137356+00:00",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -691,7 +702,7 @@
       "published_at": "Wed, 06 May 2026 07:00:00 GMT",
       "source": "Reuters",
       "category": "glovo",
-      "discovered_at": "2026-12-07T02:31:36.137356+00:00",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -702,7 +713,7 @@
       "published_at": "Wed, 06 May 2026 07:00:00 GMT",
       "source": "PYMNTS.com",
       "category": "glovo",
-      "discovered_at": "2026-12-07T02:31:36.137356+00:00",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -757,7 +768,7 @@
       "published_at": "Wed, 04 Feb 2026 08:00:00 GMT",
       "source": "NDTV Food",
       "category": "viral_food_delivery",
-      "discovered_at": "2026-12-07T02:31:36.137356+00:00",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -768,18 +779,18 @@
       "published_at": "Wed, 03 Sep 2025 07:00:00 GMT",
       "source": "The New Arab",
       "category": "controversies_food_delivery",
-      "discovered_at": "2026-12-07T02:31:36.137356+00:00",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
     },
     {
-      "title": "Uber Eats driver caught stomping and kicking customer’s food outside her front door Monique Johnson checked her doorbell camera and claims she allegedly saw the courier taking a delivery photo before stamping on and kicking the food. After posting the cli - Facebook",
+      "title": "Uber Eats driver caught stomping and kicking customer’s food outside her front door Monique Johnson checked her doorbell camera and claims she allegedly saw the courier taking a delivery photo before stamping on and kicking the food. After posting the clip, she claims that Uber added her on TikTok, but she says the company is yet to contact her directly #news #doorbellcamera #takeaway - Facebook",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNTgyZDYzZVRaaml5aHVHN3BhRjVFTmIyby1tc2VWN1ptbENPbWNCV0k2WTJkSWJXY3FXcS1seFBvRXBodG1Ya3hFcng5S0NzTGt5OHd2TnpWNGtidEs4eU13V25pT3oxenlUcFBoSWhOaG0xZWRYRDdGZ2hWMkJ1RHZEZzdtOGp1NFlMc3BELUVjUVU3R2R0VjJ5Y1M1UzNkYWtBcTZrQVhzZzJEUnl1UF9ocnBXTXk2RkxYbVJyV2d2OC1zZHdneERORGNaSThTMjFaX3JoOWlvZ01ZU2lYcw?oc=5",
       "published_at": "Wed, 03 Jun 2026 07:00:00 GMT",
       "source": "Facebook",
       "category": "uber_eats",
-      "discovered_at": "2026-12-07T02:31:36.137356+00:00",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -790,7 +801,7 @@
       "published_at": "Wed, 03 Jun 2026 07:00:00 GMT",
       "source": "Business Daily",
       "category": "glovo",
-      "discovered_at": "2026-12-07T02:31:36.137356+00:00",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -812,7 +823,7 @@
       "published_at": "Wed, 02 Sep 2020 07:00:00 GMT",
       "source": "Hotpress",
       "category": "ireland",
-      "discovered_at": "2026-12-07T02:31:36.137356+00:00",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -845,7 +856,7 @@
       "published_at": "Wed, 01 Jul 2026 07:00:00 GMT",
       "source": "Uber",
       "category": "uber_eats",
-      "discovered_at": "2026-12-07T02:31:36.137356+00:00",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -856,7 +867,7 @@
       "published_at": "Wed, 01 Apr 2026 07:00:00 GMT",
       "source": "BBC",
       "category": "uber_eats",
-      "discovered_at": "2026-12-07T02:31:36.137356+00:00",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -878,7 +889,7 @@
       "published_at": "Tue, 31 Mar 2026 07:00:00 GMT",
       "source": "ITVX",
       "category": "uber_eats",
-      "discovered_at": "2026-12-07T02:31:36.137356+00:00",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -900,7 +911,7 @@
       "published_at": "Tue, 29 Sep 2026 07:00:00 GMT",
       "source": "The Edinburgh Reporter",
       "category": "just_eat",
-      "discovered_at": "2026-12-07T02:31:36.137356+00:00",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -911,7 +922,7 @@
       "published_at": "Tue, 28 Nov 2023 08:00:00 GMT",
       "source": "The Conversation",
       "category": "uk_europe_tax_accounts",
-      "discovered_at": "2026-12-07T02:31:36.137356+00:00",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -922,7 +933,7 @@
       "published_at": "Tue, 28 Mar 2023 07:00:00 GMT",
       "source": "Washingtonian",
       "category": "portugal",
-      "discovered_at": "2026-12-07T02:31:36.137356+00:00",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -933,7 +944,7 @@
       "published_at": "Tue, 28 Jun 2022 07:00:00 GMT",
       "source": "Cambridge News",
       "category": "viral_food_delivery",
-      "discovered_at": "2026-12-07T02:31:36.137356+00:00",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -944,7 +955,7 @@
       "published_at": "Tue, 27 Oct 2026 07:00:00 GMT",
       "source": "Gadget Review",
       "category": "portugal",
-      "discovered_at": "2026-12-07T02:31:36.137356+00:00",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -956,6 +967,17 @@
       "source": "CNA",
       "category": "viral_food_delivery",
       "discovered_at": "2026-12-04T09:39:09.692665+00:00",
+      "status": "needs_review",
+      "editorial_note": "",
+      "video_permission": "not_checked"
+    },
+    {
+      "title": "Peacekeepers return from Lebanon - Belfast Telegraph",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRHdWelpNREtYVzdCUjdhWVlHQlFnbGhSZ2hYODhHaS1lNEU0NFd1c3JIWUtDSElDME9zMEhjZmVWMDFaVkk4clJMMnBRR0ZZdEItUEFkY1M5S2FtcHRtUDFWOWlmN3FHQnhaS3FIWDRXNXZJdV9pckZhV1Y2dFZRcTk1Q3VvY1RGdktkV3RXUnVvTjQ5bGpiRGY2SUQxa0xlTWJ6cy1ERlpZdDFaQnc?oc=5",
+      "published_at": "Tue, 26 May 2026 07:00:00 GMT",
+      "source": "Belfast Telegraph",
+      "category": "ireland",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -998,8 +1020,8 @@
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5RaGlDSkljTWNBLXBVM2VDZFJ2Mk4zZXhnQ0tkaGE3cm5Hd2M3VXFBS0ZqSlRoUWthNDJlTi1aU3FsaVhVS00xQW1TazUyaXVaeThwTnBIUDEzUQ?oc=5",
       "published_at": "Tue, 25 Aug 2026 07:00:00 GMT",
       "source": "BBC",
-      "category": "just_eat",
-      "discovered_at": "2026-12-07T02:31:36.137356+00:00",
+      "category": "uk",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -1065,7 +1087,7 @@
       "published_at": "Tue, 21 Nov 2023 08:00:00 GMT",
       "source": "Institute of Employment Rights",
       "category": "uk_europe_tax_accounts",
-      "discovered_at": "2026-12-07T02:31:36.137356+00:00",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -1087,7 +1109,7 @@
       "published_at": "Tue, 21 Nov 2023 08:00:00 GMT",
       "source": "Sky News",
       "category": "uk_europe_tax_accounts",
-      "discovered_at": "2026-12-07T02:31:36.137356+00:00",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -1098,7 +1120,7 @@
       "published_at": "Tue, 21 Nov 2023 08:00:00 GMT",
       "source": "Reuters",
       "category": "uk_europe_tax_accounts",
-      "discovered_at": "2026-12-07T02:31:36.137356+00:00",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -1109,7 +1131,7 @@
       "published_at": "Tue, 21 Nov 2023 08:00:00 GMT",
       "source": "BBC",
       "category": "uk_europe_tax_accounts",
-      "discovered_at": "2026-12-07T02:31:36.137356+00:00",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -1153,7 +1175,7 @@
       "published_at": "Tue, 21 Mar 2023 07:00:00 GMT",
       "source": "The Irish Times",
       "category": "ireland",
-      "discovered_at": "2026-12-07T02:31:36.137356+00:00",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -1186,7 +1208,7 @@
       "published_at": "Tue, 19 May 2026 07:00:00 GMT",
       "source": "New York Post",
       "category": "portugal",
-      "discovered_at": "2026-12-07T02:31:36.137356+00:00",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -1219,7 +1241,7 @@
       "published_at": "Tue, 18 Feb 2025 08:00:00 GMT",
       "source": "Metro.co.uk",
       "category": "curious_food_delivery",
-      "discovered_at": "2026-12-06T20:27:22.798808+00:00",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -1252,7 +1274,7 @@
       "published_at": "Tue, 17 Nov 2026 08:00:00 GMT",
       "source": "ABC News - Breaking News, Latest News and Videos",
       "category": "uber_eats",
-      "discovered_at": "2026-12-07T02:31:36.137356+00:00",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -1296,7 +1318,7 @@
       "published_at": "Tue, 17 Mar 2026 07:00:00 GMT",
       "source": "BBC",
       "category": "just_eat",
-      "discovered_at": "2026-12-07T02:31:36.137356+00:00",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -1307,7 +1329,7 @@
       "published_at": "Tue, 17 Dec 2024 08:00:00 GMT",
       "source": "Indy100",
       "category": "portugal",
-      "discovered_at": "2026-12-07T02:31:36.137356+00:00",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -1329,7 +1351,7 @@
       "published_at": "Tue, 16 Jan 2024 08:00:00 GMT",
       "source": "International Bar Association | IBA",
       "category": "uk_europe_tax_accounts",
-      "discovered_at": "2026-12-07T02:31:36.137356+00:00",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -1373,7 +1395,7 @@
       "published_at": "Tue, 14 Nov 2023 08:00:00 GMT",
       "source": "Reuters",
       "category": "uk",
-      "discovered_at": "2026-12-06T20:27:22.798808+00:00",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -1439,7 +1461,7 @@
       "published_at": "Tue, 14 Jul 2026 07:00:00 GMT",
       "source": "Wrexham and Flintshire News, Sport, Events | The Leader",
       "category": "just_eat",
-      "discovered_at": "2026-12-07T02:31:36.137356+00:00",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -1450,7 +1472,7 @@
       "published_at": "Tue, 13 Sep 2022 07:00:00 GMT",
       "source": "InfoMigrants",
       "category": "controversies_food_delivery",
-      "discovered_at": "2026-12-07T02:31:36.137356+00:00",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -1472,7 +1494,7 @@
       "published_at": "Tue, 13 May 2025 07:00:00 GMT",
       "source": "South China Morning Post",
       "category": "brazil",
-      "discovered_at": "2026-12-07T02:31:36.137356+00:00",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -1504,8 +1526,8 @@
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZlNhV1V4Z1Z0RUpONlpIS1R4TDBpRzN4WGxXa0EwVjh4Nl9VY3JMNEVGTzhMU2hKY2hBR3RKLVRrbXJBRm9JRkhpUW9GaG1JTVAwbjBjX2dkc0pmMWcwaTBXZWRTd2w2SWRnU1dzWk53THhFdW5CMm55WlRQM2ZrdkYxcDI0WlBreWItZkFkQWZ3RjEwcWhwa3FKX0FEZnIyWDZJWmlua3ZMWGtYbUxjVWJWbVZhN01nNFljWFF5OEgzeXlSUG9hUTlGeHJRVEpqTjI0NHJMbFJLUQ?oc=5",
       "published_at": "Tue, 13 Feb 2024 08:00:00 GMT",
       "source": "Sky News",
-      "category": "just_eat",
-      "discovered_at": "2026-12-04T09:39:09.692665+00:00",
+      "category": "controversies_food_delivery",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -1527,7 +1549,7 @@
       "published_at": "Tue, 12 Sep 2023 07:00:00 GMT",
       "source": "Fleet News",
       "category": "uk",
-      "discovered_at": "2026-12-06T20:27:22.798808+00:00",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -1549,7 +1571,7 @@
       "published_at": "Tue, 11 May 2021 07:00:00 GMT",
       "source": "The Guardian",
       "category": "glovo",
-      "discovered_at": "2026-12-07T02:31:36.137356+00:00",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -1560,7 +1582,7 @@
       "published_at": "Tue, 11 Aug 2026 07:00:00 GMT",
       "source": "The Guardian",
       "category": "uber_eats",
-      "discovered_at": "2026-12-07T02:31:36.137356+00:00",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -1582,7 +1604,7 @@
       "published_at": "Tue, 10 Oct 2023 07:00:00 GMT",
       "source": "Indy100",
       "category": "viral_food_delivery",
-      "discovered_at": "2026-12-07T02:31:36.137356+00:00",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -1593,7 +1615,7 @@
       "published_at": "Tue, 10 Nov 2020 08:00:00 GMT",
       "source": "Global Voices",
       "category": "brazil",
-      "discovered_at": "2026-12-07T02:31:36.137356+00:00",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -1604,7 +1626,7 @@
       "published_at": "Tue, 10 Nov 2020 08:00:00 GMT",
       "source": "SPIN1038",
       "category": "ireland",
-      "discovered_at": "2026-12-07T02:31:36.137356+00:00",
+      "discovered_at": "2026-12-07T13:15:22.905689+00:00",
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
@@ -1630,38 +1652,7 @@
       "status": "needs_review",
       "editorial_note": "",
       "video_permission": "not_checked"
-    },
-    {
-      "title": "Spain: Glovo riders in Spain to become employees - Business and Human Rights Centre",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdUlHQm4tSlk4My1CMVlTckUzeDE4cjhNdXZ6WmpsT1Nxb3huWjFFMHRLRmQ0Rml6ci1DWk90ZEVwbmxQUEUyaXg2Z0hYU19TSkxGdUFzSnkwekVNWW56VmZHZ1IxRjlRdklNUXhOQ0Mya1Bra0ZQMXFSMXVndC1RX2hEUkxUeTk4MzkzY0wwcUpFVHQ1cHhnMkNISGhoLWpnZGtVRHI1ZEd5dw?oc=5",
-      "published_at": "Tue, 10 Feb 2026 09:16:28 GMT",
-      "source": "Business and Human Rights Centre",
-      "category": "glovo",
-      "discovered_at": "2026-11-27T21:13:19.836695+00:00",
-      "status": "needs_review",
-      "editorial_note": "",
-      "video_permission": "not_checked"
-    },
-    {
-      "title": "Italy : Prosecutors open investigation against food delivery platform Foodinho over alleged labour exploitation - Business and Human Rights Centre",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPWUVWeDRqWHExTVBlcnU2SnItd3VWWl9USWtuMjVFVFk1bHNuVlY1OG91MjFmSmFXdTIxaGhVYXRHMHdhSDRaRzAxNDBDVEhIU3NKd2F3QzNHV0ZGc0tHbnlvblJLSHlzdDRPWG5fbERDQ0MwV3kyc0VrU2UyQWVoV21vZ2s0WkViRjQ4czdHTjZ6ZjVGanRZR2hxTjVkSFV3eHRjLXlsN3BoMG5rTGYxLUZIVi1Uc0Y1SHpDLUtUd3JBb2hWOWdTZklMT1RmOWdnaFdTeXBSZURnV1NJbWlHaWJLMTlSM3hsTHpVTEVR?oc=5",
-      "published_at": "Tue, 10 Feb 2026 08:00:00 GMT",
-      "source": "Business and Human Rights Centre",
-      "category": "glovo",
-      "discovered_at": "2026-12-07T02:31:36.137356+00:00",
-      "status": "needs_review",
-      "editorial_note": "",
-      "video_permission": "not_checked"
     }
   ],
-  "feed_errors": [
-    {
-      "category": "uk",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "category": "curious_food_delivery",
-      "error": "HTTP Error 429: Too Many Requests"
-    }
-  ]
+  "feed_errors": []
 }
